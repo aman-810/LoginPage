@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3n0mvCO3Oba43UYzFfbp7xaLAtSOHSa9eq_B-Obrn3Q&s=10");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.loginpage{
+    height: 70%;
+    width: 50%;
+    background-color: rgba(128, 128, 128, 0.514);
+    border-radius:20px;
+    backdrop-filter: blur(2px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.loginDetails{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+h1{
+    font-size: 50px;
+}
+input[type='email'], input[type='password']{
+    font-size:20px;
+    width: 100%;
+    padding: 10px 19px;
+    border-radius: 10px;
+    border: none;
+}
+.pass{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+button{
+    font-size: 25px;
+    padding:10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    background:linear-gradient(yellow,orange);
+}
+button:hover{
+    cursor: pointer;
+    font-size: 27px;
+}
